@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>David Myers — Product Owner · Platforms, APIs &amp; AI Products</title>
-  <meta name="description" content="David Myers — Product Owner with 10+ years building API platforms and middleware across fintech and digital banking, who also designs and ships AI products solo, from LLM pipelines to trained ML models." />
+  <meta name="description" content="David Myers — Product Owner with 10+ years building API platforms and middleware across fintech and digital banking, who also designs and ships AI products solo — LLM pipelines, retrieval systems, fine-tuned local models, and the guardrails that keep them honest." />
 
   <!-- Open Graph / social preview -->
   <meta property="og:title" content="David Myers — Product Owner · Platforms, APIs &amp; AI Products" />
@@ -41,13 +41,15 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
+        <p class="hero-availability"><span class="avail-dot" aria-hidden="true"></span> Open to new roles</p>
         <p class="hero-eyebrow">Product Owner · Platforms, APIs &amp; AI Products</p>
         <h1 class="hero-title">I turn legacy systems into modern platforms <span class="accent">and build AI products</span> from the ground up.</h1>
         <p class="hero-lead">
           Product Owner with 10+ years delivering API-driven platforms and middleware across
-          fintech and digital banking, who also designs and ships AI products solo, from LLM
-          pipelines to trained models. I bring the technical depth of a former business analyst,
-          integration specialist, and platform modernizer to every product decision.
+          fintech and digital banking, who also designs and ships AI products solo — LLM
+          pipelines, retrieval systems, fine-tuned local models, and the guardrails that keep
+          them honest. I bring the technical depth of a former business analyst, integration
+          specialist, and platform modernizer to every product decision.
         </p>
         <div class="hero-actions">
           <a href="resume.html" class="btn btn-primary">View résumé</a>
@@ -58,7 +60,7 @@
           <li><span class="stat-num">10+</span><span class="stat-label">years in product &amp; analysis</span></li>
           <li><span class="stat-num">50%</span><span class="stat-label">fewer account-linking failures</span></li>
           <li><span class="stat-num">0</span><span class="stat-label">P1/P2 incidents on a platform upgrade</span></li>
-          <li><span class="stat-num">~$800K</span><span class="stat-label">IRS cost avoidance</span></li>
+          <li><span class="stat-num">3</span><span class="stat-label">AI &amp; data products shipped solo</span></li>
         </ul>
       </div>
     </section>
@@ -213,10 +215,13 @@
         <div class="ai-note reveal">
           <span class="ai-note-label">AI in practice</span>
           <ul>
-            <li><strong>LLM pipelines in production</strong> — prompt design, chunked batching, JSON-validated output, versioned classifiers (printrate.io).</li>
-            <li><strong>AI-driven evaluation and generation</strong> — rating, fit analysis, and tailored documents on the Claude API (Job Radar).</li>
+            <li><strong>LLM pipelines in production</strong> — prompt design, chunked batching, JSON-validated output, versioned classifiers over ~250K posts (printrate.io).</li>
+            <li><strong>Model evaluation &amp; selection</strong> — an eval harness scoring models on agreement, F1, hallucination rate, and cost-per-token, so the pick is evidence, not vibes.</li>
+            <li><strong>Local LLM deployment</strong> — running Qwen3 locally, from an 8B dense model to a 30B mixture-of-experts, reasoning about quantization, VRAM, and active-vs-total params to size hardware.</li>
+            <li><strong>Fine-tuning &amp; distillation</strong> — a QLoRA fine-tune distilling a large model into a small local specialist, with train/test leakage controls.</li>
+            <li><strong>Retrieval-augmented generation, two ways</strong> — dense embeddings over a career corpus (Job Radar) and structured retrieval that constrains an LLM's verdicts (printrate.io).</li>
+            <li><strong>Guardrails &amp; orchestration</strong> — an LLM that can explain but is structurally barred from inventing numbers, enforced by a validator, plus a cost-tiered multi-agent workflow. Built with Claude Code daily.</li>
             <li><strong>Machine-learning models</strong> I trained, validated, and promoted shadow-to-live on real money (Polymarket).</li>
-            <li><strong>Build with AI agents daily</strong> — built this site with Claude Code, and use OpenClaw for autonomous workflows.</li>
           </ul>
         </div>
 
@@ -227,7 +232,7 @@
               printrate.io <span class="ext">↗</span>
             </a>
             <ul class="proj-tags">
-              <li>Python</li><li>LLM pipeline</li><li>prompt engineering</li><li>pandas / parquet</li><li>statistical modeling</li>
+              <li>Python</li><li>LLM pipeline</li><li>RAG</li><li>model eval</li><li>local LLM</li><li>statistical modeling</li>
             </ul>
           </div>
           <div class="proj-featured-body">
@@ -237,10 +242,16 @@
               stock-picking accounts on their realized returns, turning “trust me” into a measurable
               track record. I owned it end to end: defined the problem, scoped the build, and shipped
               a live product that ingests influencer posts, classifies each real call with an LLM
-              pipeline, and scores it against the market. The hardest product decision was discipline
+              pipeline, and scores it against the market. Matching each call to a real security is a
+              retrieval problem — a resolver pulls candidate listings from a security master and holds
+              the model to them — and after a bad fuzzy match produced a confident wrong verdict, I gated
+              auto-apply on retrieval confidence. The hardest product decision was discipline
               over flash — it withholds a verdict until the data clears a real statistical bar, so
-              users get an honest signal instead of false confidence. Built and run solo, which meant
-              owning every call from data integrity to what we don't ship.
+              users get an honest signal instead of false confidence. Today it tracks 116 accounts
+              across ~335K posts and 7,600+ global securities, scoring every call against its sector
+              benchmark rather than raw return, with empirical-Bayes shrinkage and false-discovery
+              control so a few lucky calls can't top the ranking — all under 2,280+ automated tests.
+              Built and run solo, which meant owning every call from data integrity to what we don't ship.
             </p>
           </div>
         </article>
@@ -250,7 +261,7 @@
             <span class="proj-kind is-private">Trading system · private</span>
             <span class="proj-name">Polymarket trading bot</span>
             <ul class="proj-tags">
-              <li>Rust</li><li>Go</li><li>TypeScript</li><li>Python</li><li>LightGBM</li><li>quant research</li>
+              <li>Rust</li><li>Go</li><li>TypeScript</li><li>Python</li><li>LightGBM</li><li>walk-forward validation</li>
             </ul>
           </div>
           <div class="proj-featured-body">
@@ -258,9 +269,14 @@
               Built an automated system that takes real positions in prediction markets on its
               own, and owned it end to end. The core product principle was discipline over speed:
               every strategy runs through a risk-and-order gate and has to prove itself
-              shadow-to-live against real market data before it can risk a dollar. Under the hood,
-              a polyglot low-latency stack — Rust execution, Go services, a TypeScript data bus,
-              Python research — where I discover quantitative signals and train ML models on
+              shadow-to-live against real market data before it can risk a dollar. That discipline
+              is literal — backtests price every fill on the executable ask from recorded order
+              books, signals must beat a shuffled null and hold up walk-forward, and nothing risks
+              capital until it has survived weeks of live shadow fills; rebuilding the price layer
+              alone re-scored 133 "winning" strategies to zero. It runs ~189K priced markets across
+              six assets, four languages, and 4,300+ automated tests. Under the hood, a polyglot
+              low-latency stack — Rust execution, Go services, a TypeScript data bus, Python
+              research — where I discover quantitative signals and train ML models on
               market-microstructure features, then promote them across cloud and local infrastructure.
             </p>
           </div>
@@ -273,7 +289,7 @@
               Job Radar <span class="ext">↗</span>
             </a>
             <ul class="proj-tags">
-              <li>Python</li><li>Flask</li><li>Claude API</li><li>LLM evaluation</li><li>web scraping</li>
+              <li>Python</li><li>Flask</li><li>Claude API</li><li>RAG</li><li>embeddings</li><li>LLM evaluation</li><li>web scraping</li>
             </ul>
           </div>
           <div class="proj-featured-body">
@@ -283,7 +299,9 @@
               into rated, ranked, auto-tailored output, pulling from 13+ job APIs and ATS
               platforms, using an LLM to score every posting against a candidate profile, run a
               fit analysis, and generate tailored resumes and cover letters, all on a Kanban
-              board. Built with Claude Code.
+              board. The generator is retrieval-augmented — it embeds a personal career corpus and pulls
+              the most relevant achievements for each posting, so every document stays grounded in real
+              experience instead of a generic template. Built with Claude Code.
             </p>
           </div>
         </article>
@@ -311,10 +329,11 @@
             <h3>AI &amp; ML</h3>
             <ul>
               <li>LLM pipelines &amp; prompt engineering</li>
-              <li>Multi-model APIs (OpenRouter, OpenAI, Claude)</li>
-              <li>Output validation &amp; versioning</li>
-              <li>ML model training (LightGBM)</li>
-              <li>AI agents (Claude Code, OpenClaw)</li>
+              <li>Model evaluation &amp; selection</li>
+              <li>Local LLM deployment (Qwen3 · MoE · quantization)</li>
+              <li>Fine-tuning &amp; distillation (QLoRA / PEFT)</li>
+              <li>RAG &amp; vector retrieval (dense + structured)</li>
+              <li>Guardrails, output validation &amp; AI agents</li>
             </ul>
           </div>
 
@@ -396,8 +415,9 @@
       <div class="container narrow center">
         <h2 class="section-title center-title"><span class="section-num">06</span> Get in touch</h2>
         <p class="prose contact-lead">
-          Looking for a product owner who can speak fluently to engineering and own the
-          integration layer? Let's talk.
+          Looking for a product owner who can speak fluently to engineering, own the
+          integration layer, and build AI products end to end? I'm actively exploring new
+          roles. Let's talk.
         </p>
         <div class="contact-actions">
           <a href="mailto:damyers82@gmail.com" class="btn btn-primary">damyers82@gmail.com</a>

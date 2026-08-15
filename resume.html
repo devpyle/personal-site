@@ -154,10 +154,11 @@
         I'm a Product Owner with 10+ years delivering API-driven platforms and middleware across
         fintech and digital banking. I own the integration layer: REST and GraphQL contracts,
         schemas, and auth flows, and I lead migrations off legacy vendor platforms without breaking
-        what customers rely on. On the side I design, build, and ship AI systems, from LLM
-        classification pipelines to trained machine-learning models running in production. I bring
-        the technical depth of a former business analyst, integration specialist, and platform
-        modernizer to every product decision.
+        what customers rely on. On the side I design, build, and ship AI systems end to end — LLM
+        pipelines with model evaluation and guardrails, retrieval-augmented generation, locally
+        deployed and fine-tuned models, and trained machine-learning models running in production.
+        I bring the technical depth of a former business analyst, integration specialist, and
+        platform modernizer to every product decision.
       </p>
     </section>
 
@@ -243,9 +244,9 @@
           <h3 class="r-job-title">printrate.io</h3>
           <span class="r-job-dates">printrate.io</span>
         </div>
-        <p class="r-job-co">Live web app · Python, LLM pipeline, prompt engineering, statistical modeling</p>
+        <p class="r-job-co">Live web app · Python, LLM pipeline, RAG, model eval, local LLM, statistical modeling</p>
         <ul>
-          <li>Built a product that grades finance influencers on what their stock picks actually return, not their follower count — owning it from problem to live product. Under the hood: an LLM pipeline that extracts and version-controls each real ticker call, scored against sector benchmarks with empirical-Bayes shrinkage and false-discovery correction for rankings that are statistically honest, not vibes.</li>
+          <li>Built a product that grades finance influencers on what their stock picks actually return, not their follower count — owning it from problem to live product. Under the hood: an LLM pipeline that extracts and version-controls each real ticker call, scored against sector benchmarks with empirical-Bayes shrinkage and false-discovery correction for rankings that are statistically honest, not vibes. A retrieval-augmented resolver ties each call to a real security from a security master and constrains the model to it, with auto-apply gated on retrieval confidence after a bad fuzzy match produced a confident wrong verdict.</li>
         </ul>
       </div>
 
@@ -254,9 +255,9 @@
           <h3 class="r-job-title">Job Radar</h3>
           <span class="r-job-dates">github.com/devpyle</span>
         </div>
-        <p class="r-job-co">Open source · Python, Flask, Claude API, LLM evaluation</p>
+        <p class="r-job-co">Open source · Python, Flask, Claude API, RAG, embeddings, LLM evaluation</p>
         <ul>
-          <li>Built an AI job-search engine that queries 13+ job APIs and ATS platforms twice daily, uses an LLM to read and rate every posting and run fit analysis against my background, and generates tailored resumes and cover letters, all tracked on a Kanban dashboard. Built with AI coding agents.</li>
+          <li>Built an AI job-search engine that queries 13+ job APIs and ATS platforms twice daily, uses an LLM to read and rate every posting and run fit analysis against my background, and generates tailored resumes and cover letters, all tracked on a Kanban dashboard. Documents come from a retrieval-augmented generation pipeline that embeds a personal career corpus and retrieves the most relevant achievements per posting to keep every draft grounded in real experience. Built with AI coding agents.</li>
         </ul>
       </div>
 
@@ -281,7 +282,7 @@
         </div>
         <div class="r-skill-row">
           <span class="r-skill-cat">AI &amp; ML</span>
-          <p class="r-skill-list">LLM pipelines, prompt engineering, multi-model APIs (OpenRouter / OpenAI / Claude), output validation, LightGBM model training, AI agents (Claude Code, OpenClaw)</p>
+          <p class="r-skill-list">LLM pipelines &amp; prompt engineering, model evaluation &amp; selection, local LLM deployment (Qwen3 / MoE / quantization), fine-tuning &amp; distillation (QLoRA / PEFT), RAG &amp; vector retrieval, guardrails &amp; output validation, LightGBM model training, AI agents (Claude Code)</p>
         </div>
         <div class="r-skill-row">
           <span class="r-skill-cat">Banking Platforms</span>
