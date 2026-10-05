@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>David Myers — Résumé</title>
+  <title>David Myers | Résumé</title>
   <meta name="description" content="Résumé of David Myers, Product Owner specializing in API platforms and middleware." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -107,8 +107,8 @@
 
     /* ---------- print ---------- */
     @media print {
-      @page { margin: 14mm; }
-      body { background: #fff; font-size: 10.5pt; line-height: 1.4; }
+      @page { margin: 12mm; }
+      body { background: #fff; font-size: 10pt; line-height: 1.35; }
       .toolbar { display: none; }
       .sheet {
         margin: 0; max-width: none; border: none; border-radius: 0;
@@ -116,8 +116,10 @@
       }
       .r-name { font-size: 22pt; }
       .r-contact { border-bottom-color: #000; }
-      .r-section { margin-top: 14pt; }
-      .r-job { margin-bottom: 11pt; }
+      .r-section { margin-top: 11pt; }
+      .r-job { margin-bottom: 8pt; }
+      .r-job ul { gap: 2pt; }
+      .r-section > h2 { margin-bottom: 6pt; }
       a { color: #000 !important; text-decoration: none; }
       .r-skill-row { grid-template-columns: 150px 1fr; }
     }
@@ -139,7 +141,7 @@
 
     <header>
       <h1 class="r-name">David Myers</h1>
-      <p class="r-headline">Product Owner — Platforms, APIs &amp; AI Products</p>
+      <p class="r-headline">Product Owner · Platforms, APIs &amp; AI Products</p>
       <div class="r-contact">
         <a href="mailto:damyers82@gmail.com">damyers82@gmail.com</a>
         <a href="https://linkedin.com/in/davidmyers82" target="_blank" rel="noopener">linkedin.com/in/davidmyers82</a>
@@ -151,12 +153,12 @@
     <section class="r-section">
       <h2>Summary</h2>
       <p class="r-summary">
-        I'm a Product Owner with 10+ years delivering API-driven platforms and middleware across
-        fintech and digital banking. I own the integration layer: REST and GraphQL contracts,
-        schemas, and auth flows, and I lead migrations off legacy vendor platforms without breaking
-        what customers rely on. On the side I design, build, and ship AI systems end to end — LLM
-        pipelines with model evaluation and guardrails, retrieval-augmented generation, locally
-        deployed and fine-tuned models, and trained machine-learning models running in production.
+        I'm a Product Owner with 15 years in financial services, most recently owning the middleware
+        API layer for a digital bank: REST and GraphQL contracts, schemas, and auth flows, and a
+        migration off a legacy vendor platform without breaking what customers rely on. On the side
+        I design, build, and ship AI systems end to end with AI coding agents: LLM pipelines with
+        model evaluation and guardrails, retrieval-augmented generation, locally deployed and
+        fine-tuned models, and trained machine-learning models running in production.
         I bring the technical depth of a former business analyst, integration specialist, and
         platform modernizer to every product decision.
       </p>
@@ -167,22 +169,22 @@
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">Product Owner — Middleware</h3>
-          <span class="r-job-dates">Oct 2024 — Present</span>
+          <h3 class="r-job-title">Product Owner, Middleware</h3>
+          <span class="r-job-dates">Oct 2024 – Sep 2026</span>
         </div>
         <p class="r-job-co">SMBC · Jenius Bank · Remote</p>
         <ul>
-          <li>Leading the migration off FIS Digital One to a proprietary in-house platform, building 15+ REST and GraphQL APIs for account linking, transfers, and autopay that replace vendor dependencies while holding feature parity across web and mobile.</li>
+          <li>Led the migration off FIS Digital One to an in-house web and mobile front end, authoring the requirements for 15+ REST and GraphQL APIs for account linking, transfers, and autopay while holding feature parity across web and mobile.</li>
           <li>Cut external account-linking failure rates by over 50% by integrating MX for account aggregation, improving customer account visibility.</li>
           <li>Upgraded the full API suite to a new version of FIS Modern Banking Platform with zero P1 or P2 incidents.</li>
-          <li>Standardized API documentation (Swagger, Apollo) across three dev teams, cutting integration ambiguity and speeding developer onboarding.</li>
+          <li>Rolled out GitHub Copilot to a development team, cutting gRPC integration and schema-build stories from 5 points to 1.</li>
         </ul>
       </div>
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">Product Owner / Scrum Master</h3>
-          <span class="r-job-dates">Aug 2021 — Jun 2024</span>
+          <h3 class="r-job-title">Product Owner</h3>
+          <span class="r-job-dates">Aug 2021 – Jun 2024</span>
         </div>
         <p class="r-job-co">Broadridge Financial Services · Raleigh, NC</p>
         <ul>
@@ -195,8 +197,8 @@
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">Business Analyst III — Digital Account Opening</h3>
-          <span class="r-job-dates">Aug 2019 — Aug 2021</span>
+          <h3 class="r-job-title">Business Analyst III, Digital Account Opening</h3>
+          <span class="r-job-dates">Aug 2019 – Aug 2021</span>
         </div>
         <p class="r-job-co">First Citizens Bank · Raleigh, NC</p>
         <ul>
@@ -209,29 +211,27 @@
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">AVP — Lead Business Functional Analyst</h3>
-          <span class="r-job-dates">Sep 2015 — Aug 2019</span>
+          <h3 class="r-job-title">AVP, Lead Business Functional Analyst</h3>
+          <span class="r-job-dates">Sep 2015 – Aug 2019</span>
         </div>
         <p class="r-job-co">Deutsche Bank Global Technology · Cary, NC</p>
         <ul>
           <li>Delivered a Brexit-compliant equities trading platform within a 6-month regulatory deadline, including full data mapping of US equity trades to the back-office settlement system.</li>
           <li>Mapped file-based trade processing to REST API calls, resolving production performance issues under rising trade volume.</li>
           <li>Built a Cucumber black-box testing service that cut platform upgrade cycles from six months to weeks.</li>
-          <li>Standardized requirements processes and implemented JAMA across multiple delivery teams.</li>
         </ul>
       </div>
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">AVP / Associate — Business Analyst</h3>
-          <span class="r-job-dates">Mar 2011 — Sep 2015</span>
+          <h3 class="r-job-title">AVP / Associate, Business Analyst</h3>
+          <span class="r-job-dates">Mar 2011 – Sep 2015</span>
         </div>
         <p class="r-job-co">Deutsche Bank AG · Jacksonville, FL</p>
         <ul>
           <li>Led a multi-year cost basis regulatory implementation across asset classes, with custom reporting for hedge fund clients.</li>
           <li>Partnered with Group Tax and Deloitte to mitigate IRS audit risk, driving roughly $800K in cost avoidance.</li>
           <li>Built a new 1099 process that eliminated regulatory errors and reduced operational exposure.</li>
-          <li>Designed automated specific-lot election and corporate-actions reconciliation workflows for tax accuracy.</li>
         </ul>
       </div>
     </section>
@@ -246,31 +246,21 @@
         </div>
         <p class="r-job-co">Live web app · Python, LLM pipeline, RAG, model eval, local LLM, statistical modeling</p>
         <ul>
-          <li>Built a product that grades finance influencers on what their stock picks actually return, not their follower count — owning it from problem to live product. Under the hood: an LLM pipeline that extracts and version-controls each real ticker call, scored against sector benchmarks with empirical-Bayes shrinkage and false-discovery correction for rankings that are statistically honest, not vibes. A retrieval-augmented resolver ties each call to a real security from a security master and constrains the model to it, with auto-apply gated on retrieval confidence after a bad fuzzy match produced a confident wrong verdict.</li>
+          <li>Built a product that grades finance influencers on what their stock picks actually return, not their follower count, owning it from problem to live product. Under the hood: an LLM pipeline that extracts and version-controls each real ticker call, scored against sector benchmarks with empirical-Bayes shrinkage and false-discovery correction so the rankings are statistically honest. A retrieval-augmented resolver ties each call to a real security and gates auto-apply on retrieval confidence.</li>
         </ul>
       </div>
 
       <div class="r-job">
         <div class="r-job-head">
-          <h3 class="r-job-title">Job Radar</h3>
-          <span class="r-job-dates">github.com/devpyle</span>
+          <h3 class="r-job-title">Thriving Lawns CRM</h3>
+          <span class="r-job-dates">thriving-lawns.com</span>
         </div>
-        <p class="r-job-co">Open source · Python, Flask, Claude API, RAG, embeddings, LLM evaluation</p>
+        <p class="r-job-co">Live business app · Cloudflare Workers, JavaScript, Stripe, Twilio, RAG, vision models</p>
         <ul>
-          <li>Built an AI job-search engine that queries 13+ job APIs and ATS platforms twice daily, uses an LLM to read and rate every posting and run fit analysis against my background, and generates tailored resumes and cover letters, all tracked on a Kanban dashboard. Documents come from a retrieval-augmented generation pipeline that embeds a personal career corpus and retrieves the most relevant achievements per posting to keep every draft grounded in real experience. Built with AI coding agents.</li>
+          <li>Replaced the SaaS CRM for my own lawn care business with an operations app I designed and shipped with AI coding agents, defining every business rule as product owner, from pricing tiers and visit schedules to payment policies. Live since September 2026 with Stripe card and ACH payments, two-way SMS, and automated state pesticide-application records, plus a retrieval-augmented assistant that answers from product labels with citations, scored against a 25-question known-answer eval.</li>
         </ul>
       </div>
 
-      <div class="r-job">
-        <div class="r-job-head">
-          <h3 class="r-job-title">Polymarket Trading Bot</h3>
-          <span class="r-job-dates">private</span>
-        </div>
-        <p class="r-job-co">Trading system · Rust, Go, TypeScript, Python, LightGBM</p>
-        <ul>
-          <li>Built and own an automated prediction-market trading system, end to end — gated by a risk/order layer and a shadow-to-live validation discipline so no strategy risks real capital unproven; powered by a polyglot low-latency stack (Rust/Go/TS/Python) with LightGBM signal models trained on market microstructure.</li>
-        </ul>
-      </div>
     </section>
 
     <section class="r-section">
@@ -290,7 +280,7 @@
         </div>
         <div class="r-skill-row">
           <span class="r-skill-cat">Product &amp; Agile</span>
-          <p class="r-skill-list">Product Owner, Scrum Master, backlog &amp; roadmap, user stories &amp; acceptance criteria, stakeholder alignment</p>
+          <p class="r-skill-list">Product ownership, Agile delivery, backlog &amp; roadmap, user stories &amp; acceptance criteria, stakeholder alignment</p>
         </div>
         <div class="r-skill-row">
           <span class="r-skill-cat">Tools</span>
@@ -310,14 +300,14 @@
           <span class="r-edu-deg">Global MBA &amp; MS, International Management</span><br />
           <span class="r-edu-school">University of North Florida · Cologne University of Applied Sciences · University of Warsaw · Cum Laude</span>
         </p>
-        <span class="r-edu-dates">2009 — 2010</span>
+        <span class="r-edu-dates">2009 – 2010</span>
       </div>
       <div class="r-edu">
         <p class="r-edu-main">
           <span class="r-edu-deg">BBA, Accounting</span><br />
           <span class="r-edu-school">University of North Florida, Jacksonville, FL · Minor in Business Administration</span>
         </p>
-        <span class="r-edu-dates">2005 — 2008</span>
+        <span class="r-edu-dates">2005 – 2008</span>
       </div>
     </section>
 
