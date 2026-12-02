@@ -149,9 +149,9 @@
               </div>
               <p class="tl-company">First Citizens Bank <span class="tl-loc">· Raleigh, NC</span></p>
               <ul class="tl-points">
-                <li>Integrated digital account opening with Q2 Online Banking via bi-directional API flows, cutting completion time by 50%.</li>
-                <li>Designed and launched a new credit card application that tripled customer volumes.</li>
-                <li>Implemented fraud tooling — LexisNexis ThreatMetrix and Fraudpoint — to reduce online fraud.</li>
+                <li>Integrated digital applications with Q2 Online Banking in both directions; prefilling existing customers' data cut their application time by about 50%.</li>
+                <li>Led requirements for a new digital credit card application that roughly tripled online card volume, and built the bank's first online business account opening.</li>
+                <li>Led the bank's first live use of LexisNexis ThreatMetrix, defining the data and pass/fail logic, then wrote the fraud team's playbook and trained them.</li>
                 <li>Mentored and trained new business analysts across the practice area.</li>
               </ul>
               <ul class="tl-tags">
@@ -221,7 +221,7 @@
             <li><strong>Fine-tuning &amp; distillation</strong> — a QLoRA fine-tune distilling a large model into a small local specialist, with train/test leakage controls.</li>
             <li><strong>Retrieval-augmented generation, three ways</strong> — dense embeddings over a career corpus (Job Radar), structured retrieval that constrains an LLM's verdicts (printrate.io), and a cited Q&amp;A assistant over pesticide labels, scored against a known-answer eval (Thriving Lawns CRM).</li>
             <li><strong>Guardrails &amp; orchestration</strong> — an LLM that can explain but is structurally barred from inventing numbers, enforced by a validator, plus a cost-tiered multi-agent workflow. Built with Claude Code daily.</li>
-            <li><strong>Machine-learning models</strong> I trained, validated, and promoted shadow-to-live on real money (Polymarket).</li>
+            <li><strong>Machine-learning experiments</strong> on market-microstructure features, validated walk-forward against a shuffled null before anything is promoted (Polymarket).</li>
           </ul>
         </div>
 
@@ -247,10 +247,11 @@
               the model to them — and after a bad fuzzy match produced a confident wrong verdict, I gated
               auto-apply on retrieval confidence. The hardest product decision was discipline
               over flash — it withholds a verdict until the data clears a real statistical bar, so
-              users get an honest signal instead of false confidence. Today it tracks 225 accounts and
-              has graded ~343K calls across 7,600+ global securities, scoring every call against its sector
-              benchmark rather than raw return, with empirical-Bayes shrinkage and false-discovery
-              control so a few lucky calls can't top the ranking — all under 4,000+ automated tests.
+              users get an honest signal instead of false confidence. Today it tracks 226 accounts and
+              has classified 440K+ ticker mentions across 11,700 securities, scoring ~47K qualifying
+              calls. Equity calls are measured against a sector benchmark rather than raw return, crypto
+              calls are scored separately, and empirical-Bayes shrinkage and false-discovery control
+              keep a few lucky calls from topping the ranking, all under 4,300+ automated tests.
               Built and run solo, which meant owning every call from data integrity to what we don't ship.
             </p>
           </div>
@@ -278,8 +279,11 @@
               fill themselves in, with live weather at the property, when a job is marked done. The
               AI pieces are built as drafts to verify, never as the authority: a retrieval-augmented
               assistant that answers from pesticide labels and NC State references with numbered
-              citations, scored against a 25-question known-answer eval, plus vision models that read
-              receipts and product labels.
+              citations, scoring 23 of 25 on a known-answer eval, plus vision models that read
+              receipts, product labels and soil-lab reports. Since launch I've added online estimates
+              customers approve themselves, a unified texting and email inbox, soil-test tracking with a
+              customer portal view, and a guarded operations token that lets AI agents act in the live
+              app only with explicit confirmation and an audit log.
             </p>
           </div>
         </article>
@@ -289,23 +293,23 @@
             <span class="proj-kind is-private">Trading system · private</span>
             <span class="proj-name">Polymarket trading bot</span>
             <ul class="proj-tags">
-              <li>Rust</li><li>Go</li><li>TypeScript</li><li>Python</li><li>LightGBM</li><li>walk-forward validation</li>
+              <li>Rust</li><li>Go</li><li>TypeScript</li><li>Python</li><li>ML experiments</li><li>walk-forward validation</li>
             </ul>
           </div>
           <div class="proj-featured-body">
             <p class="proj-desc">
-              Built an automated system that takes real positions in prediction markets on its
-              own, and owned it end to end. The core product principle was discipline over speed:
-              every strategy runs through a risk-and-order gate and has to prove itself
-              shadow-to-live against real market data before it can risk a dollar. That discipline
-              is literal — backtests price every fill on the executable ask from recorded order
-              books, signals must beat a shuffled null and hold up walk-forward, and nothing risks
-              capital until it has survived weeks of live shadow fills; rebuilding the price layer
-              alone re-scored 133 "winning" strategies to zero. It runs ~189K priced markets across
-              six assets, four languages, and 4,300+ automated tests. Under the hood, a polyglot
-              low-latency stack — Rust execution, Go services, a TypeScript data bus, Python
-              research — where I discover quantitative signals and train ML models on
-              market-microstructure features, then promote them across cloud and local infrastructure.
+              Built an automated trading system for prediction markets and owned it end to end. The
+              core product principle was discipline over speed: every strategy runs through a
+              risk-and-order gate and a shadow-to-live promotion pipeline, and has to prove itself
+              against real market data before it can risk a dollar. That discipline is literal:
+              backtests price every fill on the executable ask from recorded order books, signals must
+              beat a shuffled null and hold up walk-forward, and nothing is promoted until it has
+              survived weeks of shadow fills. Rebuilding the price layer alone re-scored 133 "winning"
+              strategies to zero. It records price history for ~475K markets across seven crypto
+              assets, with 8,000+ automated tests across four languages: Rust execution, Go services,
+              a TypeScript data bus and Python research, where I run quantitative signal discovery and
+              ML experiments on market-microstructure features. Recent work moved the order path to
+              the venue's V2 protocol ahead of its switchover.
             </p>
           </div>
         </article>
@@ -329,7 +333,9 @@
               fit analysis, and generate tailored resumes and cover letters, all on a Kanban
               board. The generator is retrieval-augmented — it embeds a personal career corpus and pulls
               the most relevant achievements for each posting, so every document stays grounded in real
-              experience instead of a generic template. Built with Claude Code.
+              experience instead of a generic template. Recent additions: a calibrated fit-scoring rubric, a background
+              drafting queue, a label for likely green-card (PERM) recruitment ads, and Cloudflare Access plus
+              CSRF and SSRF hardening in front of the dashboard. Built with Claude Code.
             </p>
           </div>
         </article>
